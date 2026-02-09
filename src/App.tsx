@@ -1,14 +1,19 @@
-import "./App.css";
 import { useState } from "react";
+import Send from "./Send.tsx";
+import Receive from "./Receive.tsx";
+import Wrapper from "./Wrapper";
 
 function App() {
   const [count, setCount] = useState(0);
 
   return (
-    <div>
-      <h1>Remote Application</h1>;<p>Count: {count}</p>
+    <Wrapper>
+      <h1 className="text-2xl text-primary-400">Remote Application</h1>;
+      <p>Count: {count}</p>
       <button onClick={() => setCount(count + 1)}>Increment</button>
-    </div>
+      <Send />
+      <Receive />
+    </Wrapper>
   );
 }
 

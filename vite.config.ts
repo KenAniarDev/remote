@@ -8,6 +8,17 @@ export default defineConfig(({ mode }) => {
     build: {
       target: "chrome89",
     },
+    base: "http://localhost:4174/",
+    server: {
+      port: 4174,
+      cors: true,
+      strictPort: true,
+    },
+    preview: {
+      port: 4174,
+      cors: true,
+      strictPort: true,
+    },
     plugins: [
       federation({
         filename: "remoteEntry.js",
@@ -16,7 +27,6 @@ export default defineConfig(({ mode }) => {
           "./Receive": "./src/Receive.tsx",
           "./Send": "./src/Send.tsx",
         },
-        remotes: {},
         shared: {
           react: {
             requiredVersion: dependencies.react,
