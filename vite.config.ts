@@ -25,8 +25,8 @@ export default defineConfig(({ mode }) => {
         filename: "remoteEntry.js",
         name: "remote",
         exposes: {
-          "./Receive": "./src/Receive.tsx",
-          "./Send": "./src/Send.tsx",
+          "./Receive": "./src/modules/receive-module.tsx",
+          "./Send": "./src/modules/send-module.tsx",
         },
         shared: {
           react: {
