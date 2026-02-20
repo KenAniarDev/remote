@@ -16,8 +16,8 @@
 
     /* Bundler mode */
     "moduleResolution": "bundler",
-    "allowImportingTsExtensions": true,
-    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": false, // ← must be false for emit
+    "verbatimModuleSyntax": false, // ← can conflict with dts emit
     "moduleDetection": "force",
     "noEmit": true,
     "jsx": "react-jsx",
